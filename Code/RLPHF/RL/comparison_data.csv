@@ -1,0 +1,36 @@
+chart,side,item,percentage
+gender,china_benchmark,Female,49.376105
+gender,china_benchmark,Male,50.623895
+age,china_benchmark,18-27,14.299602350069817
+age,china_benchmark,51-60,17.82306080734054
+age,china_benchmark,41-50,19.12518084749186
+age,china_benchmark,28-40,25.02624455606312
+age,china_benchmark,60+,23.72591143903466
+education,china_benchmark,Bachelor's Degree,8.419275
+education,china_benchmark,Master's Degree or Above,0.967869
+education,china_benchmark,High School/Technical School,16.37018
+education,china_benchmark,College,9.957014
+education,china_benchmark,Middle School or Below,64.285662
+occupation,china_benchmark,Student,0.0
+occupation,china_benchmark,Teacher,3.378464
+occupation,china_benchmark,Tech Developer/Engineer,3.268916
+occupation,china_benchmark,Freelancer,0.0
+occupation,china_benchmark,Worker/Laborer,25.790071
+occupation,china_benchmark,Administrative,6.946299
+occupation,china_benchmark,Government Official,0.181337
+occupation,china_benchmark,Medical Staff,1.736483
+occupation,china_benchmark,Service Worker,16.588383
+occupation,china_benchmark,Self-employed,0.0
+occupation,china_benchmark,Marketing/Sales/Business,15.627492
+occupation,china_benchmark,Business Manager,2.024778
+occupation,china_benchmark,Finance/Accounting/Audit,2.946982
+occupation,china_benchmark,Researcher,0.069684
+occupation,china_benchmark,Designer,0.353845
+occupation,china_benchmark,Retired,0.0
+occupation,china_benchmark,Agriculture/Fishery Worker,20.602845
+occupation,china_benchmark,Other / Hard to Map,0.484421
+income,china_benchmark,Low quintile,4.4566
+income,china_benchmark,Lower-middle quintile,9.9679
+income,china_benchmark,Middle quintile,15.6029
+income,china_benchmark,Upper-middle quintile,24.4064
+income,china_benchmark,High quintile,45.5662

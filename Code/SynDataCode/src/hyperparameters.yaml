@@ -1,0 +1,62 @@
+# 数据路径
+DATA:
+  HUMAN_DATA_PATH: 
+  QUESTION_JSON_PATH: 
+  QUESTION_NEW_JSON_PATH: 
+  OUTPUT_DIR: 
+# 数据增强流程开关
+AUGMENTATION:
+  # true: 不召回邻居，直接让LLM生成新数据（除不召回外其余流程不变）
+  # false: 保持原有“召回邻居作为参考”的生成方式
+  DISABLE_RETRIEVAL: true
+
+
+# Profile相关配置
+PROFILE:
+  COLUMNS: ["您的性别：", "您的年龄段：", "您的学历：", "您目前从事的职业：", "您的年收入情况："]
+
+# 邻居检索配置
+NEIGHBOR_RETRIEVAL:
+  MAX_NEIGHBORS: 15  # 最大邻居数
+  NEIGHBOR_THRESHOLD: 5  # 邻居数门限
+  REAL_RATIO_THRESHOLD: 1  # 真人比例门限
+
+# 轮次配置
+ROUNDS:
+  - round: 1
+    max_neighbors: 10
+    neighbor_threshold: 3
+    real_ratio_threshold: 1
+    use_synthetic: false
+  - round: 2
+    max_neighbors: 15
+    neighbor_threshold: 5
+    real_ratio_threshold: 0.7
+    use_synthetic: true
+  - round: 3
+    max_neighbors: 15
+    neighbor_threshold: 8
+    real_ratio_threshold: 0.8
+    use_synthetic: true
+
+# LLM API配置
+LLM:
+  API_URL: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  API_KEY:
+  MODEL: "qwen-plus"
+  MAX_TOKENS: 8296
+  TEMPERATURE: 0.7
+  TIMEOUT: 30
+  MAX_RETRIES: 3
+  RETRY_DELAY: 2
+
+# 多线程配置
+THREADING:
+  NUM_WORKERS: 5
+  QUEUE_SIZE: 100
+
+# 日志配置
+LOGGING:
+  LOG_DIR: 
+  LOG_LEVEL: "INFO"
+
